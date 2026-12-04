@@ -1,0 +1,301 @@
+/* =========================================================
+   FEUILLE DE STYLE EXTERNE - PROJET CV WEB 1 (TP7)
+   Palette claire : Nuances de Beige (#FAF7F0, #F3ECE0, #E6DEC8) & Vert clair (#DDE8D8)
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Verdana, Geneva, Arial, sans-serif;
+    background-color: #FAF7F0;
+    color: #3b352c;
+    line-height: 150%;
+}
+
+/* Barre latérale fixe (TP6 & TP7) */
+aside.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 22%;
+    height: 100vh;
+    background-color: #EFE7D6;
+    border-right: 2px solid #d4c6ae;
+    padding: 20px 15px;
+    text-align: center;
+    overflow-y: auto;
+    z-index: 10;
+}
+
+html[dir="rtl"] aside.sidebar {
+    left: auto;
+    right: 0;
+    border-right: none;
+    border-left: 2px solid #d4c6ae;
+}
+
+/* Photo de profil circulaire */
+.photo-profil {
+    width: 165px;
+    height: 165px;
+    border-radius: 50%;
+    border: 4px solid #ffffff;
+    box-shadow: 0px 4px 10px rgba(90, 78, 60, 0.15);
+    margin: 10px auto 15px auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* Sélecteur de langue (FR | EN | AR) */
+.langues {
+    margin-bottom: 15px;
+    padding: 6px;
+    background-color: #FAF7F0;
+    border: 1px solid #dfd3be;
+    border-radius: 8px;
+}
+
+.langues a {
+    color: #4a4236;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.85em;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.langues a:hover,
+.langues a.active-lang {
+    background-color: #8fa889;
+    color: #ffffff;
+}
+
+/* Menu de navigation (Sélecteurs avancés TP7) */
+nav ul {
+    list-style-type: none;
+    margin: 15px 0;
+}
+
+nav > ul > li {
+    margin-bottom: 8px;
+}
+
+nav > ul > li:first-child a {
+    border-left: 4px solid #8fa889;
+}
+
+nav ul li a {
+    display: block;
+    padding: 9px 12px;
+    background-color: #FAF7F0;
+    color: #3b352c;
+    border: 1px solid #e2d7c3;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9em;
+    border-radius: 6px;
+    transition: background-color 0.3s, color 0.3s, transform 0.2s;
+}
+
+nav ul li a:hover {
+    background-color: #DDE8D8;
+    color: #2c3e2e;
+    transform: translateX(4px);
+}
+
+html[dir="rtl"] nav ul li a:hover {
+    transform: translateX(-4px);
+}
+
+/* Icônes LinkedIn & GitHub */
+.reseaux-sociaux {
+    margin-top: 20px;
+}
+
+.reseaux-sociaux a {
+    display: inline-block;
+    margin: 0 8px;
+    text-decoration: none;
+}
+
+.icone-sociale {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+    background-color: #ffffff;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.icone-sociale:hover {
+    transform: scale(1.18);
+}
+
+/* Contenu principal */
+.contenu-principal {
+    margin-left: 22%;
+    width: 78%;
+}
+
+html[dir="rtl"] .contenu-principal {
+    margin-left: 0;
+    margin-right: 22%;
+}
+
+header {
+    background-color: #E7EFE3;
+    padding: 35px 30px;
+    text-align: center;
+    border-bottom: 2px solid #c5d6be;
+}
+
+header h1 {
+    font-family: Verdana, sans-serif;
+    font-size: 2.8em;
+    color: #354738;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+header .sous-titre {
+    font-style: italic;
+    font-size: 1.2em;
+    color: #5c6e5e;
+    font-weight: bold;
+}
+
+main {
+    padding: 25px 35px;
+}
+
+section {
+    background-color: #F4EFE6;
+    border: 1px solid #e0d5c1;
+    border-radius: 10px;
+    padding: 20px 25px;
+    margin-bottom: 25px;
+    box-shadow: 0px 3px 8px rgba(90, 78, 60, 0.06);
+}
+
+h2 {
+    font-size: 1.4em;
+    color: #465e49;
+    border-bottom: 2px solid #b8ccb0;
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+}
+
+.infos-perso p {
+    margin-bottom: 10px;
+    font-size: 1em;
+}
+
+.etiquette {
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    font-size: 1.08em;
+    color: #2f3b30;
+}
+
+.infos-perso a {
+    color: #4a6b4e;
+    text-decoration: underline;
+}
+
+/* Tableaux structurés (TP7) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background-color: #FFFFFF;
+}
+
+th, td {
+    border: 1px solid #d9ceb8;
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+html[dir="rtl"] th,
+html[dir="rtl"] td {
+    text-align: right;
+}
+
+th {
+    background-color: #DCE7D7;
+    color: #2f4232;
+    font-weight: bold;
+}
+
+table td {
+    color: #3b352c;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #FAF7F0;
+}
+
+tbody tr:hover {
+    background-color: #EBF2E8;
+    transition: background-color 0.25s;
+}
+
+/* Bouton de téléchargement / ouverture du certificat PDF */
+.btn-pdf {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #8fa889;
+    color: #ffffff !important;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.88em;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-pdf:hover {
+    background-color: #6e8a68;
+    transform: scale(1.05);
+}
+
+ol.liste-romaine {
+    list-style-type: upper-roman;
+    margin-left: 25px;
+}
+
+html[dir="rtl"] ol.liste-romaine {
+    margin-left: 0;
+    margin-right: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Footer avec pseudo-classes (TP7) */
+footer {
+    background-color: #EFE7D6;
+    border-top: 2px solid #d4c6ae;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+    color: #4a4236;
+}
+
+footer a:link {
+    color: #354738;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer a:visited {
+    color: #5c6e5e;
+}
